@@ -1,0 +1,1 @@
+select i.SKU, i.SKU_Description, i.WarehouseID, w.WarehouseCity, w.WarehouseState from INVENTORY as i, WAREHOUSE as w where WarehouseCity="Atlanta" or WarehouseCity="Bangor" or WarehouseCity="Chicago";

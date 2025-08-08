@@ -1,0 +1,1 @@
+select SKU, SKU_Description, WarehouseID from INVENTORY where WarehouseID in (select WarehouseID from WAREHOUSE where Manager = "Lucille Smith");

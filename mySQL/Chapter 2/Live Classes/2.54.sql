@@ -1,0 +1,2 @@
+-- subqueries are used to query a table so it's resulting table can be used in the outer query for conditions, selections, et cetera --
+-- while join is used to combine records(rows) from different tables based on an identical column or a condition --

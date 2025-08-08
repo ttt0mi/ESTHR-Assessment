@@ -1,0 +1,1 @@
+select i.SKU, i.SKU_Description, w.WarehouseID from INVENTORY as i, WAREHOUSE as w where w.Manager = "Lucille Smith" and i.WarehouseID = w.WarehouseID;

@@ -1,0 +1,1 @@
+-- we cannot use a subquery because we were instructed to use only one table & cause we did not need it? i do not know really --

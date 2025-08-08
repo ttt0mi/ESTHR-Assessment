@@ -1,0 +1,1 @@
+select w.WarehouseID, w.WarehouseCity, w.WarehouseState, w.Manager, i.SKU, i.SKU_Description, i.QuantityOnHand from INVENTORY as i join WAREHOUSE as w on w.Manager = "Lucille Smith" and i.WarehouseID = w.WarehouseID;

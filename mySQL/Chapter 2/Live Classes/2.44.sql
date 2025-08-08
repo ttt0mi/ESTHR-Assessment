@@ -1,0 +1,1 @@
+select concat(i.SKU_Description, " is located in ", w.WarehouseCity) as ItemLocation from INVENTORY as i, WAREHOUSE as w;

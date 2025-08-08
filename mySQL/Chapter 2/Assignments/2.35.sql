@@ -1,0 +1,2 @@
+-- count() returns the number of records(rows) under a particular field(column). any field datatype is allowed --
+-- sum() returns a reduction of all record(row) values under a particular field(column). it requires a numerical field --

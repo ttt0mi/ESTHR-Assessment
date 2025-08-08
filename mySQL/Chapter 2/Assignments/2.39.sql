@@ -1,0 +1,3 @@
+-- The where clause was applied before the having clause --
+-- The 'where' clause specified which QualityOnHand records would be used in the initial sum() function --
+-- while the 'having' clause specified which grouping would be displayed in the final table --

@@ -1,0 +1,1 @@
+select SKU_Description, SKU from INVENTORY;

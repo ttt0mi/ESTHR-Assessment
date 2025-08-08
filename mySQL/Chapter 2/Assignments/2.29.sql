@@ -1,0 +1,1 @@
+select SKU, SKU_Description, WarehouseID, QuantityOnHand from INVENTORY where QuantityOnHand > 0 and QuantityOnHand < 10;
